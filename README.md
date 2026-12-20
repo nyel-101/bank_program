@@ -5,6 +5,7 @@ A project repository for bank_program.
 ## Project Structure
 
 - `LICENSE`
+- `README.md`
 - `bank_program/`
 - `furry/`
 - `fury/`
